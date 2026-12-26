@@ -1,6 +1,21 @@
-# never upload raw owner data
+# Never commit private Excel/data exports
 *.xlsx
 *.xls
+*.xlsm
+*.xlsb
+*.csv
 ~$*
-node_modules/
+
+# Secrets and local files
+.env
+.env.*
+*.pem
+*.key
+token*.txt
+password*.txt
+
+# OS / editor noise
 .DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
