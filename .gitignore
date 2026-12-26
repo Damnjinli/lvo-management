@@ -1,0 +1,6 @@
+# never upload raw owner data
+*.xlsx
+*.xls
+~$*
+node_modules/
+.DS_Store
