@@ -1,12 +1,3 @@
-# LVO-GT Management Fee Portal
-
-## ដាក់លើអ៊ីនធឺណិតឱ្យអ្នកផ្សេងមើលបាន (GitHub Pages, free)
-1. Create a free account at github.com. Click **New repository** → name it `lvo-management` → **Public** → Create.
-2. Click **uploading an existing file**. Drag in everything from this folder (`index.html`, `.nojekyll`, `tools`, `README.md`). Click **Commit changes**.
-3. **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main, folder: / (root) → Save.**
-4. After 1–2 minutes the link appears: `https://damnjinli.github.io/lvo-management/` — send it to everyone.
-
-## ចែករំលែកទិន្នន័យ (one-click publish)
 One time only, make a token so the website can save the data file for you:
 1. GitHub → your profile picture → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
 2. Repository access: **Only select repositories** → `lvo-management`. Permissions → Repository permissions → **Contents: Read and write**. Generate, then copy the token.
